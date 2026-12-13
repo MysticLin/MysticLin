@@ -1,0 +1,17 @@
+<svg color="#c8daf1" xmlns="http://www.w3.org/2000/svg" width="336" height="86" viewBox="0 0 336 86"><g shape-rendering="crispEdges">
+    <path d="M12 0 H388 v4h4v4h4v4h4
+      V74 h-4v4h-4v4h-4v4 H12 v-4h-4v-4h-4v-4h-4
+      V12 h4v-4h4v-4h4Z" fill="#85c9b3"/>
+    <path d="M14 2 H386 v4h4v4h4v4h4
+      V72 h-4v4h-4v4h-4v4 H14 v-4h-4v-4h-4v-4h-4
+      V14 h4v-4h4v-4h4Z" fill="#374961"/>
+    <path d="M14 2 H386 v4h4v4h4v4h4
+      V69 h-4v4h-4v4h-4v4 H14 v-4h-4v-4h-4v-4h-4
+      V14 h4v-4h4v-4h4Z" fill="#101823"/>
+  </g><g font-family="Segoe UI, Microsoft YaHei UI, PingFang SC, sans-serif">
+      <g transform="translate(18 14)"><svg width="24" height="24" fill="#3e927c" id="Book_Bookmark" data-name="Book Bookmark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20,17h1V16h1V2H21V1H4V2H3V3H2V21H3v1H4v1H21V22h1V21H21V20H20Zm-2,4H5V20H4V18H5V17H18ZM4,3h8v7h1V9h1V8h1V9h1v1h1V3h3V15H4Z"/></svg>
+</g>
+      <text x="54" y="31" font-size="17" font-weight="600" fill="#e2eaf7">unity-csharp-learn</text>
+      <text x="20" y="61" font-size="15" fill="#b7cce2">从 C# 语法练到游戏里的背包和存档。</text>
+      <text text-anchor="end" x="386" y="31" font-size="14" fill="#90caff">练习 ↗</text>
+    </g></svg>

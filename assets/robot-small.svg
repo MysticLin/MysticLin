@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="86" viewBox="0 0 400 86"><g shape-rendering="crispEdges">
+    <path d="M12 0 H388 v4h4v4h4v4h4
+      V74 h-4v4h-4v4h-4v4 H12 v-4h-4v-4h-4v-4h-4
+      V12 h4v-4h4v-4h4Z" fill="#94bee5"/>
+    <path d="M14 2 H386 v4h4v4h4v4h4
+      V72 h-4v4h-4v4h-4v4 H14 v-4h-4v-4h-4v-4h-4
+      V14 h4v-4h4v-4h4Z" fill="#dfedfb"/>
+    <path d="M14 2 H386 v4h4v4h4v4h4
+      V69 h-4v4h-4v4h-4v4 H14 v-4h-4v-4h-4v-4h-4
+      V14 h4v-4h4v-4h4Z" fill="white"/>
+  </g><g font-family="Segoe UI, Microsoft YaHei UI, PingFang SC, sans-serif">
+      <g transform="translate(18 14)"><svg width="24" height="24" fill="#467fb2" id="Robot" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><rect x="14" y="15" width="3" height="1"/><rect x="11" y="15" width="2" height="1"/><rect x="7" y="15" width="3" height="1"/><path d="m19,7h-1v-1h-5v-3h-2v3h-5v1h-1v1h-1v10h1v1h1v1h12v-1h1v-1h1v-10h-1v-1Zm-2,10v1H7v-1h-1v-8h1v-1h10v1h1v8h-1Z"/><polygon points="23 11 23 16 22 16 22 17 21 17 21 10 22 10 22 11 23 11"/><polygon points="2 10 3 10 3 17 2 17 2 16 1 16 1 11 2 11 2 10"/><rect x="14" y="10" width="3" height="3"/><rect x="7" y="10" width="3" height="3"/></svg>
+</g>
+      <text x="54" y="31" font-size="17" font-weight="600" fill="#223f5c">simple-unity-digital-twin</text>
+      <text x="20" y="61" font-size="15" fill="#536779">让 Unity 里的四足机器人跟着真机一起动。</text>
+      
+    </g></svg>
