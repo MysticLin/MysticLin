@@ -22,7 +22,7 @@ jobs:
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           repository: MysticLin/GitHub-Profile-Beautifier
-          ref: dfa9ad50fa4a120cf48bc8782db8793142a690da
+          ref: 344226aeea1e659fb2808c3c57d239d2379eaf40
           path: .github/beautifier
           persist-credentials: false
       - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
